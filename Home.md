@@ -1,5 +1,4 @@
-### About
-`Artefact is an RPG created in vanilla Minecraft, for singleplayer. It takes place in a fantasy world, which features both a sandbox experience and an adventure mode story experience. This is done by having the outside world include various enemies and ways to interact with the environment, but towns, cities, and dungeons put the player in adventure mode and include pretty much exclusively predetermined story encounters and interactions. The game is built on two main pillars: story and combat.` *-razorsharp*
+### [Click for External Wiki Page](https://origami-games.github.io/artefact/wiki)
 
-## Contents
-- [Discord](https://discord.gg/k7gRYYY)
+#### Imperius' Return
+‘Artefact - Imperius’ Return’ is an RPG created in vanilla Minecraft, for singleplayer. It takes place in a vibrant fantasy world focused on story and combat. The gameplay is not realistic or gritty, it’s fun for the sake of fun. The combat will make you feel like a badass and the story is full of un-seriousness not typically found in large-scale fantasy.
